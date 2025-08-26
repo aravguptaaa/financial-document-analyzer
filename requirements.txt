@@ -1,0 +1,20 @@
+# Keep crewai at version 0.130.0 as requested by the assignment
+crewai==0.130.0
+
+# Let pip determine the best compatible versions for the rest
+crewai-tools
+python-dotenv
+pypdf
+openai
+
+# For the FastAPI web server
+fastapi
+uvicorn
+python-multipart
+
+# For the background worker queue
+celery==5.4.0
+redis==5.0.4
+
+# For database integration
+sqlalchemy==2.0.30
